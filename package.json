@@ -20,5 +20,8 @@
   "dependencies": {
     "mqtt": "^5.14.1",
      "os": "^0.1.2",
+    "macaddress": "^0.2.9",
+    "lodash": "^4.17.21",
+    "systeminformation": "^5.20.7"
   }
 }
