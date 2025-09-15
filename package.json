@@ -1,0 +1,22 @@
+{
+  "name": "liquidctl2mqtt",
+  "version": "1.0.0",
+  "description": "MQTT sensors for liquidctl",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EvanC-Au/liquidctl2mqtt.git"
+  },
+  "author": "Evan Cottle (evan@cottle.au / github/EvanC-Au",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/EvanC-Au/liquidctl2mqtt/issues"
+  },
+  "homepage": "https://github.com/EvanC-Au/liquidctl2mqtt#readme",
+  "dependencies": {
+    "mqtt": "^5.14.1"
+  }
+}
