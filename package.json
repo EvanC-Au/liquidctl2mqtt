@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "MQTT sensors for liquidctl",
   "main": "index.js",
+  "type":"module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -17,6 +18,7 @@
   },
   "homepage": "https://github.com/EvanC-Au/liquidctl2mqtt#readme",
   "dependencies": {
-    "mqtt": "^5.14.1"
+    "mqtt": "^5.14.1",
+     "os": "^0.1.2",
   }
 }
