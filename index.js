@@ -28,6 +28,8 @@ let refreshinterval = process.env.L2M_INTERVAL;
 
 const pkg = JSON.parse(readFileSync("./package.json", "utf8"));
 
+// TODO: Fix OS/Manufacturer data fetching
+// TODO: Remove hardcoded test sensor 
 let hadiscovery = {
     "dev": {
         "ids": sys_macAddress,
