@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import mqtt from "mqtt";
 import os from "os";
 import macaddress from "macaddress";
