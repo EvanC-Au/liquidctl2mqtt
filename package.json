@@ -1,27 +1,34 @@
 {
   "name": "liquidctl2mqtt",
   "version": "1.0.0",
-  "description": "MQTT sensors for liquidctl",
+  "description": "Publishes liquidctl sensor data to MQTT, with Home Assistant discovery",
   "main": "index.js",
-  "type":"module",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/EvanC-Au/liquidctl2mqtt.git"
   },
-  "author": "Evan Cottle (evan@cottle.au / github/EvanC-Au",
+  "keywords": [
+    "liquidctl",
+    "mqtt",
+    "home-assistant"
+  ],
+  "author": "Evan Cottle <evan@cottle.au> (https://github.com/EvanC-Au)",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/EvanC-Au/liquidctl2mqtt/issues"
   },
   "homepage": "https://github.com/EvanC-Au/liquidctl2mqtt#readme",
+  "engines": {
+    "node": ">=18.2.0"
+  },
   "dependencies": {
-    "mqtt": "^5.14.1",
-     "os": "^0.1.2",
+    "lodash": "^4.18.1",
     "macaddress": "^0.2.9",
-    "lodash": "^4.17.21",
-    "systeminformation": "^5.20.7"
+    "mqtt": "^5.18.1",
+    "systeminformation": "^5.33.44"
   }
 }
